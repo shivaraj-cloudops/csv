@@ -1,0 +1,8 @@
+# Never commit private credentials or temporary identity material.
+*private*.key
+*private*.pem
+*.p12
+*.pfx
+*.env
+.env*
+!.env.example
